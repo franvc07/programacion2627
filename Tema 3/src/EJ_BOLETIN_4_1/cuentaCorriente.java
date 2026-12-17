@@ -1,4 +1,4 @@
-package EJ_BOLETIN;
+package EJ_BOLETIN_4_1;
 
 //Realizar un programa que permita gestionar el saldo de una cuenta corriente. Una
 //vez introducido el saldo inicial, se mostrará un menú que permitirá efectuar las
@@ -24,8 +24,6 @@ public class cuentaCorriente {
         contReintegro = 0;
     }
 
-    public double retirarSaldo(){
 
-    }
 
 }
